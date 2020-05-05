@@ -6,8 +6,8 @@
 
 # Week 2
 
-## [2.1 - Tweede test met Roger]()
+## [2.1 - Tweede test met Roger](https://github.com/CountNick/web-design-1920/wiki/2.1-Tweede-test-met-Roger)
 
 # Week 3
 
-## [3.1 - Tweede test met Roger]()
+## [3.1 - Derde test met Roger]()
