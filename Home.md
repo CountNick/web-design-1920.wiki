@@ -11,3 +11,5 @@
 # Week 3
 
 ## [3.1 - Derde test met Roger](https://github.com/CountNick/web-design-1920/wiki/3.1-Derde-test-met-Roger)
+
+# [Reflectie](https://github.com/CountNick/web-design-1920/wiki/Reflectie)
